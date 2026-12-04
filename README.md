@@ -18,3 +18,9 @@ Steps to Push Existing Code to GitHub
 9. Push Code to GitHub: Run git push -u origin main to upload the committed code to GitHub.
 
 10. Verify the Upload: Open your GitHub repository in the browser and check whether your project files have been uploaded successfully.
+
+
+
+Fork SetUp :
+Clone Repo 
+Open Sln file in file explorer
