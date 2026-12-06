@@ -52,7 +52,7 @@ namespace EmployeeManagement.Controllers
             }
         }
 
-        [HttpPut("uid")]
+        [HttpPut("{uid:guid}")]
         public async Task<IActionResult> Update(Guid uid, EmployeeDto dto)
         {
             try
@@ -73,10 +73,10 @@ namespace EmployeeManagement.Controllers
             }
         }
 
-        [HttpDelete("uid")]
-        public async Task<IActionResult> Delete(Guid uid)
+        [HttpDelete("{uid:guid}")]
+        public async Task<IActionResult> Delete(Guid uId)
         {
-            var deleted = await _service.DeleteAsync(uid);
+            var deleted = await _service.DeleteAsync(uId);
 
             if (!deleted)
                 return NotFound(new { message = "Employee not found." });

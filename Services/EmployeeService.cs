@@ -41,7 +41,7 @@ namespace EmployeeManagement.Services
         {
             var employee = new Employee
             {
-                Name = dto.FullName.Trim(),
+                Name = dto.Name.Trim(),
                 Email = dto.Email.Trim(),
                 Department = dto.Department.Trim(),
                 Salary = dto.Salary
@@ -60,7 +60,7 @@ namespace EmployeeManagement.Services
             if (employee is null)
                 return null;
 
-            employee.Name = dto.FullName.Trim();
+            employee.Name = dto.Name.Trim();
             employee.Email = dto.Email.Trim();
             employee.Department = dto.Department.Trim();
             employee.Salary = dto.Salary;
